@@ -2,6 +2,28 @@
 
 ---
 
+## [8e847b8] - 2026-12-29 22:37:00 IST
+
+- **Progression**: `9446b26` --> `5ce13e3` --> `8e847b8`
+- **Old Commit Hash**: `9446b26`
+- **New Commit Hash**: `8e847b8`
+- **Timestamp (IST)**: `2026-12-29 22:37:00 IST`
+- **Commit Message**: `feat: add photo updates`
+
+### Progression Summary
+Added `Source-Code/lib/services/photo_update_service.dart` for sit photo timelines.
+Enforced allowed image types (`jpg`, `jpeg`, `png`, `webp`) and a 5 MB file size limit.
+Flagged uploaded photos with `metadataStripped: true` to protect location privacy.
+Restricted timeline visibility strictly to the owner and accepted sitter.
+
+### Keylogger Report
+Checked `setup/keylogger/Windows/logs/` for the latest session log file.
+No `.log` files exist in that directory, so no keylogger diff was available to compare.
+All changes in this commit were generated for Phase 4, Prompt 17.
+Once a keylogger session log is recorded, subsequent entries will compare against it.
+
+---
+
 ## [9446b26] - 2026-12-29 22:36:00 IST
 
 - **Progression**: `b990706` --> `29e881c` --> `9446b26`
