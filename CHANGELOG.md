@@ -2,6 +2,28 @@
 
 ---
 
+## [87fc8fd] - 2026-12-29 22:26:00 IST
+
+- **Progression**: `a38f6cc` --> `3ef8928` --> `87fc8fd`
+- **Old Commit Hash**: `a38f6cc`
+- **New Commit Hash**: `87fc8fd`
+- **Timestamp (IST)**: `2026-12-29 22:26:00 IST`
+- **Commit Message**: `feat: add authentication`
+
+### Progression Summary
+Added `Source-Code/lib/services/auth_service.dart` supporting local sign-up, login, and logout with `shared_preferences`.
+Implemented password hashing so plaintext passwords are never persisted.
+Added role-based helper checks (`isOwner`, `isVerifiedSitter`, `isAdmin`, `canAccessPrivatePage`).
+Supported updating user records safely while keeping demo accounts functional for local testing.
+
+### Keylogger Report
+Checked `setup/keylogger/Windows/logs/` for the latest session log file.
+No `.log` files exist in that directory, so no keylogger diff was available to compare.
+All changes in this commit were generated for Phase 2, Prompt 6.
+Once a keylogger session log is recorded, subsequent entries will compare against it.
+
+---
+
 ## [a38f6cc] - 2026-12-29 22:25:00 IST
 
 - **Progression**: `87c6d4f` --> `425015e` --> `a38f6cc`
