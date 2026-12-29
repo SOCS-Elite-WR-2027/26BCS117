@@ -2,6 +2,28 @@
 
 ---
 
+## [c614e1f] - 2026-12-29 22:33:00 IST
+
+- **Progression**: `9a9236d` --> `c172c0e` --> `c614e1f`
+- **Old Commit Hash**: `9a9236d`
+- **New Commit Hash**: `c614e1f`
+- **Timestamp (IST)**: `2026-12-29 22:33:00 IST`
+- **Commit Message**: `feat: protect home access details`
+
+### Progression Summary
+Added `Source-Code/lib/services/access_control_service.dart` enforcing visibility rules for private home details.
+Allowed exact address, entry instructions, and emergency contact access only to the owner and accepted sitter within the sit window.
+Added `redactForPublic` to ensure exact addresses are never exposed in public search results.
+Prepared the permission helper for reuse by the digital house manual.
+
+### Keylogger Report
+Checked `setup/keylogger/Windows/logs/` for the latest session log file.
+No `.log` files exist in that directory, so no keylogger diff was available to compare.
+All changes in this commit were generated for Phase 3, Prompt 13.
+Once a keylogger session log is recorded, subsequent entries will compare against it.
+
+---
+
 ## [9a9236d] - 2026-12-29 22:32:00 IST
 
 - **Progression**: `5956a18` --> `f299b2b` --> `9a9236d`
