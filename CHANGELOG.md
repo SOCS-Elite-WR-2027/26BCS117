@@ -2,6 +2,28 @@
 
 ---
 
+## [041ae3b] - 2026-12-29 22:45:00 IST
+
+- **Progression**: `072a30f` --> `4396465` --> `041ae3b`
+- **Old Commit Hash**: `072a30f`
+- **New Commit Hash**: `041ae3b`
+- **Timestamp (IST)**: `2026-12-29 22:45:00 IST`
+- **Commit Message**: `feat: add reporting and blocking`
+
+### Progression Summary
+Added `Source-Code/lib/services/safety_service.dart` with user reporting and blocking actions.
+Added an admin-only review list for submitted safety reports.
+Restricted emergency contact visibility strictly to the owner and accepted sitter during an active sit.
+Completed Phase 5 (Trust and swaps), reaching 25 primary commits.
+
+### Keylogger Report
+Checked `setup/keylogger/Windows/logs/` for the latest session log file.
+No `.log` files exist in that directory, so no keylogger diff was available to compare.
+All changes in this commit were generated for Phase 5, Prompt 25.
+Once a keylogger session log is recorded, subsequent entries will compare against it.
+
+---
+
 ## [072a30f] - 2026-12-29 22:44:00 IST
 
 - **Progression**: `e5fff67` --> `4e42682` --> `072a30f`
