@@ -2,6 +2,28 @@
 
 ---
 
+## [bcda0a8] - 2026-12-29 22:29:00 IST
+
+- **Progression**: `162ca26` --> `b69c3d6` --> `bcda0a8`
+- **Old Commit Hash**: `162ca26`
+- **New Commit Hash**: `bcda0a8`
+- **Timestamp (IST)**: `2026-12-29 22:29:00 IST`
+- **Commit Message**: `feat: add home profiles`
+
+### Progression Summary
+Updated `Source-Code/lib/screens/my_home_screen.dart` to render owner home listings from `DemoData.homes`.
+Displayed approximate area, description, plant info, pet care needs, parcel instructions, and household notes.
+Marked exact addresses and entry instructions with a clear privacy badge instead of displaying them publicly.
+Kept the screen minimal and mobile-first.
+
+### Keylogger Report
+Checked `setup/keylogger/Windows/logs/` for the latest session log file.
+No `.log` files exist in that directory, so no keylogger diff was available to compare.
+All changes in this commit were generated for Phase 3, Prompt 9.
+Once a keylogger session log is recorded, subsequent entries will compare against it.
+
+---
+
 ## [162ca26] - 2026-12-29 22:28:00 IST
 
 - **Progression**: `096be05` --> `7ee0832` --> `162ca26`
