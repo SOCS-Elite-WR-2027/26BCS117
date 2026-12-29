@@ -2,6 +2,28 @@
 
 ---
 
+## [9a9236d] - 2026-12-29 22:32:00 IST
+
+- **Progression**: `5956a18` --> `f299b2b` --> `9a9236d`
+- **Old Commit Hash**: `5956a18`
+- **New Commit Hash**: `9a9236d`
+- **Timestamp (IST)**: `2026-12-29 22:32:00 IST`
+- **Commit Message**: `feat: add applications`
+
+### Progression Summary
+Added `Source-Code/lib/services/application_service.dart` enforcing verified-only sitter applications.
+Implemented owner acceptance logic allowing only one accepted sitter per sit.
+Declined competing pending applications automatically when one sitter is accepted.
+Blocked overlapping bookings using `SchedulingService.hasConflict`.
+
+### Keylogger Report
+Checked `setup/keylogger/Windows/logs/` for the latest session log file.
+No `.log` files exist in that directory, so no keylogger diff was available to compare.
+All changes in this commit were generated for Phase 3, Prompt 12.
+Once a keylogger session log is recorded, subsequent entries will compare against it.
+
+---
+
 ## [5956a18] - 2026-12-29 22:31:00 IST
 
 - **Progression**: `7377bc7` --> `b4ef0c5` --> `5956a18`
