@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+
+# Flutter / Dart
+Source-Code/.dart_tool/
+Source-Code/.flutter-plugins
+Source-Code/.flutter-plugins-dependencies
+Source-Code/.packages
+Source-Code/build/
+Source-Code/android/local.properties
+Source-Code/ios/Flutter/Generated.xcconfig
+Source-Code/windows/flutter/ephemeral/
+Source-Code/linux/flutter/ephemeral/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keylogger runtime logs
+setup/keylogger/Windows/logs/*.log
