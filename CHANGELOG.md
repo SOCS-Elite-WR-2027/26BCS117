@@ -2,6 +2,28 @@
 
 ---
 
+## [096be05] - 2026-12-29 22:27:00 IST
+
+- **Progression**: `87fc8fd` --> `0eb2dca` --> `096be05`
+- **Old Commit Hash**: `87fc8fd`
+- **New Commit Hash**: `096be05`
+- **Timestamp (IST)**: `2026-12-29 22:27:00 IST`
+- **Commit Message**: `feat: add user profiles`
+
+### Progression Summary
+Updated `Source-Code/lib/screens/profile_screen.dart` with profile view and edit modes.
+Added editable fields for name, role, neighbourhood, bio, plant experience, pet experience, and availability.
+Connected profile edits to `AuthService.updateUser` for persistent updates.
+Kept a clean unauthenticated state when no user is signed in.
+
+### Keylogger Report
+Checked `setup/keylogger/Windows/logs/` for the latest session log file.
+No `.log` files exist in that directory, so no keylogger diff was available to compare.
+All changes in this commit were generated for Phase 2, Prompt 7.
+Once a keylogger session log is recorded, subsequent entries will compare against it.
+
+---
+
 ## [87fc8fd] - 2026-12-29 22:26:00 IST
 
 - **Progression**: `a38f6cc` --> `3ef8928` --> `87fc8fd`
