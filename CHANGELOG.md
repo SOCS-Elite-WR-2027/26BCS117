@@ -2,6 +2,28 @@
 
 ---
 
+## [87c6d4f] - 2026-12-29 22:24:00 IST
+
+- **Progression**: `7fd20c5` --> `e1c2c2e` --> `87c6d4f`
+- **Old Commit Hash**: `7fd20c5`
+- **New Commit Hash**: `87c6d4f`
+- **Timestamp (IST)**: `2026-12-29 22:24:00 IST`
+- **Commit Message**: `feat: add layout and navigation`
+
+### Progression Summary
+Updated `Source-Code/lib/main.dart` and `Source-Code/lib/app.dart` to launch `HomeSitterApp` with a 6-tab navigation bar.
+Added mobile-first placeholder screens for Home, Sits, My Home, Calendar, Messages, and Profile.
+Added clear quick entry points on `HomeScreen` for Reminders, Digital House Manual, Parcel Log, and Maintenance Reports.
+Preserved the existing Material 3 theme setup in `app_theme.dart`.
+
+### Keylogger Report
+Checked `setup/keylogger/Windows/logs/` for the latest session log file.
+No `.log` files exist in that directory, so no keylogger diff was available to compare.
+All changes in this commit were generated for Phase 1, Prompt 4.
+Once a keylogger session log is recorded, subsequent entries will compare against it.
+
+---
+
 ## [7fd20c5] - 2026-12-29 22:22:00 IST
 
 - **Progression**: `be7c3ea` --> `19d9a7b` --> `7fd20c5`
