@@ -2,6 +2,28 @@
 
 ---
 
+## [0c95a55] - 2026-12-29 22:34:00 IST
+
+- **Progression**: `c614e1f` --> `beaba36` --> `0c95a55`
+- **Old Commit Hash**: `c614e1f`
+- **New Commit Hash**: `0c95a55`
+- **Timestamp (IST)**: `2026-12-29 22:34:00 IST`
+- **Commit Message**: `feat: add digital house manual`
+
+### Progression Summary
+Added `Source-Code/lib/screens/house_manual_screen.dart` displaying appliance, Wi-Fi, rubbish, plant, pet, and household notes.
+Gated access with `AccessControlService.canViewPrivateHomeDetails` so only the owner and accepted sitter can view it during the sit window.
+Displayed a clear permission notice when access is denied.
+Completed Phase 3 (Homes and sits).
+
+### Keylogger Report
+Checked `setup/keylogger/Windows/logs/` for the latest session log file.
+No `.log` files exist in that directory, so no keylogger diff was available to compare.
+All changes in this commit were generated for Phase 3, Prompt 14.
+Once a keylogger session log is recorded, subsequent entries will compare against it.
+
+---
+
 ## [c614e1f] - 2026-12-29 22:33:00 IST
 
 - **Progression**: `9a9236d` --> `c172c0e` --> `c614e1f`
