@@ -2,6 +2,28 @@
 
 ---
 
+## [5956a18] - 2026-12-29 22:31:00 IST
+
+- **Progression**: `7377bc7` --> `b4ef0c5` --> `5956a18`
+- **Old Commit Hash**: `7377bc7`
+- **New Commit Hash**: `5956a18`
+- **Timestamp (IST)**: `2026-12-29 22:31:00 IST`
+- **Commit Message**: `feat: add sit search and matching`
+
+### Progression Summary
+Added `Source-Code/lib/services/matching_service.dart` with explainable smart matching using approximate neighbourhood, availability, and care experience.
+Updated `Source-Code/lib/screens/sits_screen.dart` with a neighbourhood filter and ranked match cards.
+Displayed match factors as chips while keeping exact home addresses hidden.
+Users retain final decision control over applications.
+
+### Keylogger Report
+Checked `setup/keylogger/Windows/logs/` for the latest session log file.
+No `.log` files exist in that directory, so no keylogger diff was available to compare.
+All changes in this commit were generated for Phase 3, Prompt 11.
+Once a keylogger session log is recorded, subsequent entries will compare against it.
+
+---
+
 ## [7377bc7] - 2026-12-29 22:30:00 IST
 
 - **Progression**: `bcda0a8` --> `04b2aa9` --> `7377bc7`
