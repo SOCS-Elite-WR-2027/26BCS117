@@ -2,6 +2,28 @@
 
 ---
 
+## [7fd20c5] - 2026-12-29 22:22:00 IST
+
+- **Progression**: `be7c3ea` --> `19d9a7b` --> `7fd20c5`
+- **Old Commit Hash**: `be7c3ea`
+- **New Commit Hash**: `7fd20c5`
+- **Timestamp (IST)**: `2026-12-29 22:22:00 IST`
+- **Commit Message**: `feat: add data models`
+
+### Progression Summary
+Added `Source-Code/lib/models/models.dart` implementing all 15 core HomeSitter entities with JSON serialization.
+Included privacy-aware fields for homes, house manuals, metadata-stripped photos, and consent-based location sharing.
+Added `docs/DATA.md` documenting each entity, its purpose, and privacy constraints.
+Kept persistence compatible with `shared_preferences` as specified by the template.
+
+### Keylogger Report
+Checked `setup/keylogger/Windows/logs/` for the latest session log file.
+No `.log` files exist in that directory, so no keylogger diff was available to compare.
+All changes in this commit were generated for Phase 1, Prompt 3.
+Once a keylogger session log is recorded, subsequent entries will compare against it.
+
+---
+
 ## [be7c3ea] - 2026-12-29 22:20:00 IST
 
 - **Progression**: `f869420` --> `12240b0` --> `be7c3ea`
