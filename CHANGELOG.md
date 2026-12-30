@@ -2,6 +2,28 @@
 
 ---
 
+## [55ff98c] - 2026-12-30 11:03:00 IST
+
+- **Progression**: `06a1350` --> `db586c2` --> `55ff98c`
+- **Old Commit Hash**: `06a1350`
+- **New Commit Hash**: `55ff98c`
+- **Timestamp (IST)**: `2026-12-30 11:03:00 IST`
+- **Commit Message**: `docs: finalise readme`
+
+### Progression Summary
+Updated `README.md` with HomeSitter features, setup instructions, fictional demo accounts, and screenshot placeholders.
+Added configuration notes for reminders and the optional AI help assistant.
+Documented known limitations for local persistence and APK builds.
+Completed all 28 HomeSitter prompts (Phase 1 through Phase 6).
+
+### Keylogger Report
+Checked `setup/keylogger/Windows/logs/` for the latest session log file.
+No `.log` files exist in that directory, so no keylogger diff was available to compare.
+All changes in this commit were generated for Phase 6, Prompt 28.
+Once a keylogger session log is recorded, subsequent entries will compare against it.
+
+---
+
 ## [06a1350] - 2026-12-30 11:02:00 IST
 
 - **Progression**: `36cce94` --> `e77a84a` --> `ad11b51` --> `06a1350`
