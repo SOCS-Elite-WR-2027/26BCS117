@@ -27,9 +27,9 @@ class HomeScreen extends StatelessWidget {
                     spacing: 8,
                     runSpacing: 8,
                     children: [
-                      FilledButton.icon(onPressed: () => onNavigate(1), icon: const Icon(Icons.search), label: 'Browse Sits'),
-                      OutlinedButton.icon(onPressed: () => onNavigate(2), icon: const Icon(Icons.house), label: 'My Home'),
-                      OutlinedButton.icon(onPressed: () => onNavigate(3), icon: const Icon(Icons.calendar_month), label: 'Calendar'),
+                      FilledButton.icon(onPressed: () => onNavigate(1), icon: const Icon(Icons.search), label: const Text('Browse Sits')),
+                      OutlinedButton.icon(onPressed: () => onNavigate(2), icon: const Icon(Icons.house), label: const Text('My Home')),
+                      OutlinedButton.icon(onPressed: () => onNavigate(3), icon: const Icon(Icons.calendar_month), label: const Text('Calendar')),
                     ],
                   ),
                 ],
